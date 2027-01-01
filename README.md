@@ -13,7 +13,7 @@ I am a chemical engineering graduate student passionate about data science, comp
 🔹 Python 🔹 C++ 🔹 JavaScript
 
 ### Research and Development:
-🔹 Process Modeling and Simulation 🔹 Machine Learning in Chemical Engineering 🔹 Molecular Dynamics Studies  
+🔹 Process Modeling and Simulation 🔹 Machine Learning in Chemical Engineering 🔹 Atomistic Simulations & Scientific Computing
 
 ### Continuous Learning:
 I am committed to **lifelong learning** and **expanding my skill set** through courses, workshops, and collaborative projects.
