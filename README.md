@@ -2,23 +2,15 @@
   <img src="https://komarev.com/ghpvc/?username=LD-Shell&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views"/>
 </p>
 
-# Hi 👋, I’m Dara  
+# Hi, I’m Dara  
 
 ## About Me  
 I am a chemical engineering graduate student passionate about data science, computational tools, and machine learning. My focus is on leveraging these technologies to solve industrial challenges and drive innovation.
 
 ---
 
-## My Skills  
-
 ### Programming Languages:
 🔹 Python 🔹 C++ 🔹 JavaScript
-
-### Tools and Technologies:
-🔹 Jupyter Notebooks 🔹 Git and GitHub 🔹 MATLAB 🔹 HYSYS  
-
-### Data Analysis and Visualization:
-🔹 Matplotlib, Seaborn 🔹 Tableau  
 
 ### Research and Development:
 🔹 Process Modeling and Simulation 🔹 Machine Learning in Chemical Engineering 🔹 Molecular Dynamics Studies  
